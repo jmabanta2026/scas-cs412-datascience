@@ -1,0 +1,5 @@
+student_id,full_name,program,gpa,year_level,disciplinary_flag,course_code,midterm_score,attendance_pct
+ST-101,Juan Dela Cruz,BSIT,3.85,3,False,CS 412,88.5,95
+ST-102,Maria Clara,BSCS,3.92,4,False,CS 412,94.0,98
+ST-106,Elena Adarna,BSCOE,3.78,4,False,CS 412,89.0,94
+ST-107,Jose Rizal,BSCS,4.0,4,False,CS 412,99.0,100
